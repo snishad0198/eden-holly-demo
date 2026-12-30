@@ -628,10 +628,26 @@ footer .col a:hover{color:#fff}
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
     });
   },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el,i){
+  var revealEls=document.querySelectorAll('.reveal');
+  revealEls.forEach(function(el,i){
     el.style.transitionDelay=((i%4)*70)+'ms';
     io.observe(el);
   });
+  function revealCheck(){
+    revealEls.forEach(function(el){
+      if(el.classList.contains('in'))return;
+      var r=el.getBoundingClientRect();
+      if(r.top<window.innerHeight*0.94 && r.bottom>0)el.classList.add('in');
+    });
+  }
+  window.addEventListener('scroll',revealCheck,{passive:true});
+  window.addEventListener('resize',revealCheck);
+  window.addEventListener('load',revealCheck);
+  setTimeout(revealCheck,120);
+  setTimeout(revealCheck,900);
+  setTimeout(function(){
+    revealEls.forEach(function(el){el.classList.add('in');});
+  },3500);
 
   /* treatments tabs */
   var tabBtns=document.querySelectorAll('.tabs button');
