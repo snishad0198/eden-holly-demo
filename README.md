@@ -9,8 +9,7 @@ A premium demo homepage concept for **Eden Holly Clinic**, an aesthetics clinic 
 - Hero with the clinic's positioning, credentials and most-booked treatments with real prices
 - Full treatment menu with the clinic's published prices: dermal filler, anti-wrinkle, skin and regenerative treatments, packages and dissolving
 - About Eden: the rebrand from FillerdWithLove, honest-advice approach and clinic principles
-- Booking in three steps, clinic address, WhatsApp and Instagram contact routes
-- WhatsApp enquiry form that opens a pre-filled message to the clinic
+- Booking in three steps and consultation details
 - FAQ answered from the clinic's own booking notes
 - Book buttons go to the clinic's real online booking page
 
