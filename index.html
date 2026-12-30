@@ -244,6 +244,81 @@ footer .col a:hover{color:#fff}
   .foot-grid{grid-template-columns:1fr}
   section{padding:68px 0}
 }
+/* responsive: every device, sections fit one screen */
+html,body{max-width:100%;overflow-x:clip}
+img,svg{max-width:100%}
+section{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+section>.wrap{width:100%}
+#gallery{min-height:0}
+@media (min-width:1600px){:root{--max:1480px}body{font-size:17.5px}}
+@media (max-width:1280px){.hero h1{font-size:clamp(52px,8vw,104px)}}
+@media (max-width:1020px){
+  section{min-height:0;padding:64px 0}
+  .hero{min-height:100svh;justify-content:center}
+  .hero-side{grid-template-columns:1fr 1fr;align-items:start}
+  .hero-media img{height:100%;min-height:320px}
+  .hero-index{height:100%}
+  .sec-head{margin-bottom:34px}
+  .gallery img{aspect-ratio:16/10}
+}
+@media (max-width:760px){
+  :root{--pad:18px}
+  section{padding:52px 0}
+  h2{font-size:clamp(34px,10vw,46px)}
+  .lede{font-size:15.5px}
+  .hero{padding-top:calc(var(--header-h) + 14px);justify-content:flex-start}
+  .hero h1{font-size:clamp(44px,13.5vw,60px);margin:14px 0 16px}
+  .hero .lede{margin-bottom:22px}
+  .hero-meta{margin-top:24px;padding-top:16px;gap:8px 18px}
+  .hero-meta span:nth-child(3){display:none}
+  .hero-side{grid-template-columns:1fr;gap:14px;margin-top:26px}
+  .hero-media img{height:230px;min-height:0}
+  .hero-index{display:none}
+  .hero-index{padding:18px 18px 4px}
+  .hero-index a{padding:10px 0}
+  .hero-index .t{font-size:18px}
+  .hero-foot{display:none}
+  .tabs button{font-size:14px}
+  .row{padding:13px 0;gap:14px}
+  .row .name{font-size:17.5px}
+  .row .note{font-size:12.5px}
+  .row .price b{font-size:15.5px}
+  .menu-note{margin-top:20px}
+  .about-card{padding:28px 24px}
+  .stats{margin-top:28px}
+  .principle{padding:16px 0;gap:14px}
+  .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--pad) * -1);padding:0 var(--pad)}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery figure{flex:0 0 82%;scroll-snap-align:start}
+  .gallery img{aspect-ratio:4/3}
+  .step{padding:18px 0;gap:16px}
+  .faq button{padding:18px 0;font-size:19px}
+  footer{padding:52px 0 28px}
+  .page{padding-top:calc(var(--header-h) + 34px)}
+  .page h1{font-size:clamp(40px,12vw,56px)}
+  .grid2{margin-top:30px;gap:26px}
+  .card{padding:24px 20px}
+  .dates{grid-template-columns:repeat(7,1fr);gap:5px}
+  .date{padding:9px 1px}.date b{font-size:17px}.date small{font-size:9.5px}
+  .stepbar span{font-size:10.5px;letter-spacing:.06em}
+  .amounts{grid-template-columns:repeat(4,1fr);gap:7px}
+  .amounts .chip{font-size:18px;padding:14px 2px}
+  .giftcard{padding:24px}
+}
+@media (max-width:400px){
+  .wordmark{font-size:17px;letter-spacing:.16em}
+  .hero-cta .btn{padding:14px 10px;font-size:13.5px}
+  .hero-media img{height:210px}
+  .row .note{display:none}
+  .dates{grid-template-columns:repeat(4,1fr)}
+  .amounts{grid-template-columns:repeat(2,1fr)}
+  .mobile-menu a.big{font-size:28px;padding:13px 0}
+}
+@media (max-height:700px) and (min-width:761px){
+  section{padding:56px 0}
+  .hero-media img{height:300px}
+  .hero h1{font-size:clamp(48px,7vw,84px)}
+}
 </style>
 </head>
 <body>
