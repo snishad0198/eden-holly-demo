@@ -343,7 +343,7 @@ section>.wrap{width:100%}
       <a href="#faq">FAQ</a>
       <a href="#book">Visit</a>
     </nav>
-    <a class="btn small" href="booking.html" target="_blank" rel="noopener">Book online
+    <a class="btn small" href="booking.html">Book online
       <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
       <svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -363,7 +363,7 @@ section>.wrap{width:100%}
   <a class="big" href="gift-cards.html">Gift cards</a>
   <a class="big" href="#faq">FAQ</a>
   <a class="big" href="#book">Visit &amp; enquire</a>
-  <a class="btn" href="booking.html" target="_blank" rel="noopener">Book online</a>
+  <a class="btn" href="booking.html">Book online</a>
 </div>
 
 <main id="top">
@@ -377,7 +377,7 @@ section>.wrap{width:100%}
           <h1 class="reveal">Natural results,<br><em>honest advice.</em></h1>
           <p class="lede reveal">Tox, filler and skin treatments by Eden, a GDC registered practitioner with 7+ years experience. Enhancing what is already yours, never changing your face.</p>
           <div class="hero-cta reveal">
-            <a class="btn" href="booking.html" target="_blank" rel="noopener">Book a consultation
+            <a class="btn" href="booking.html">Book a consultation
               <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a class="btn light" href="#treatments">Treatments &amp; prices</a>
           </div>
@@ -503,7 +503,7 @@ section>.wrap{width:100%}
 
       <div class="menu-note">
         <span><svg class="ic sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v.01M12 11v5"/></svg>Some treatments need a suitability check first. Message before booking jawline or tear trough.</span>
-        <a class="btn small" href="booking.html" target="_blank" rel="noopener">Check availability
+        <a class="btn small" href="booking.html">Check availability
           <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
@@ -577,7 +577,7 @@ section>.wrap{width:100%}
           <p>Not sure which treatment suits you? A consultation gives you honest advice before any treatment.</p>
           <div class="row" style="border-top:1px solid var(--line-soft)"><div><div class="name">Consultation with Eden</div><div class="note">30 minutes, advice before treatment</div></div><div class="price"><b>£25</b><span>30 mins</span></div></div>
           <div class="row"><div><div class="name">Existing client review</div><div class="note">After treatment with Eden</div></div><div class="price"><b>Free</b><span>15 mins</span></div></div>
-          <a class="btn" style="margin-top:26px" href="booking.html" target="_blank" rel="noopener">Book online
+          <a class="btn" style="margin-top:26px" href="booking.html">Book online
             <svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <p class="fine">Suitability notes are shown at booking for jawline, tear trough and dissolving.</p>
         </div>
@@ -639,7 +639,7 @@ section>.wrap{width:100%}
       </div>
       <div class="col">
         <h4>Clinic</h4>
-        <a href="booking.html" target="_blank" rel="noopener">Book online</a>
+        <a href="booking.html">Book online</a>
         <a href="gift-cards.html">Gift cards</a>
         <a href="#book">Consultation</a>
         <a href="#faq">FAQ</a>
@@ -672,19 +672,6 @@ section>.wrap{width:100%}
   onScroll();
 
   
-/* imagery */
-.hero-media{position:relative}
-.hero-media img{width:100%;height:clamp(300px,44vh,430px);object-fit:cover;object-position:center 18%;display:block}
-.hero-media figcaption{position:absolute;left:18px;bottom:18px;background:rgba(250,246,241,.92);backdrop-filter:blur(8px);padding:10px 16px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rouge-deep)}
-.hero-side{display:grid;gap:18px}
-.gallery{display:grid;grid-template-columns:1.25fr .85fr .85fr;gap:18px}
-.gallery figure{position:relative;overflow:hidden}
-.gallery img{width:100%;height:100%;aspect-ratio:4/3.4;object-fit:cover;display:block;transition:transform 1.2s var(--ease)}
-.gallery figure:hover img{transform:scale(1.04)}
-.gallery figcaption{position:absolute;left:16px;bottom:16px;background:rgba(33,26,24,.72);color:var(--porcelain);padding:8px 14px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
-@media (max-width:1020px){.gallery{grid-template-columns:1fr 1fr}.gallery figure:first-child{grid-column:1/-1}}
-@media (max-width:640px){.gallery{grid-template-columns:1fr}.hero-media img{height:340px}}
-
 /* reveal */
   var io=new IntersectionObserver(function(entries){
     entries.forEach(function(e){
