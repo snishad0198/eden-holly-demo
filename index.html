@@ -454,6 +454,37 @@ h2{font-size:clamp(30px,3.4vw,46px)}
 .gallery img{aspect-ratio:16/8.5}
 .faq button{padding:14px 0}
 @media (max-width:760px){section{padding:40px 0}h2{font-size:clamp(30px,9vw,40px)}}
+/* mobile UI: less text, clean buttons */
+.btn{white-space:nowrap}
+@media (max-width:760px){
+  .hero h1{font-size:clamp(40px,11.5vw,52px);margin:12px 0 14px}
+  .hero .lede{font-size:15px;margin-bottom:20px}
+  .hero-cta{flex-direction:column;align-items:stretch;gap:10px}
+  .hero-cta .btn{width:100%;justify-content:center;padding:15px 18px;font-size:14px}
+  .hero-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;font-size:12.5px}
+  .sec-head .lede{display:none}
+  .row{padding:12px 0}
+  .row .note{display:none}
+  .row .name{font-size:17px}
+  .tabs{overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{white-space:nowrap}
+  .about-copy p+p{display:none}
+  .about-card p{display:none}
+  .principles{grid-template-columns:repeat(3,1fr);gap:14px}
+  .principle{display:block;padding-top:12px}
+  .principle p{display:none}
+  .principle h3{font-size:14.5px;line-height:1.25}
+  .step p{display:none}
+  .step{padding:14px 0}
+  .visit-row{padding:12px 0}
+  .faq button{font-size:17px}
+  .faq .answer p{font-size:14px}
+  .gallery figcaption{font-size:13px}
+  .menu-note p{font-size:13.5px}
+  .page h1{font-size:clamp(34px,10vw,46px)}
+  .page .lede{font-size:15px}
+}
 </style>
 </head>
 <body>
