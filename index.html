@@ -319,6 +319,55 @@ section>.wrap{width:100%}
   .hero-media img{height:300px}
   .hero h1{font-size:clamp(48px,7vw,84px)}
 }
+/* fitting fix: hero and sections fit one screen */
+.hero{min-height:100svh;justify-content:center;padding-top:calc(var(--header-h) + 18px);padding-bottom:16px}
+.hero-grid{align-items:center;gap:clamp(32px,5vw,72px)}
+.hero h1{font-size:clamp(52px,6.4vw,96px);margin:16px 0 20px}
+.hero .lede{margin-bottom:26px}
+.hero-meta{margin-top:28px;padding-top:18px}
+.hero-side{gap:14px}
+.hero-media img{height:clamp(230px,32vh,320px)}
+.hero-index{padding:20px 24px 6px}
+.hero-index a{padding:10px 0}
+.hero-index .t{font-size:19px}
+.hero-foot{margin-top:26px;padding:13px 0 2px}
+section{padding:clamp(54px,7.5vh,84px) 0}
+.sec-head{margin-bottom:clamp(28px,4.5vh,44px)}
+h2{font-size:clamp(38px,4.6vw,60px)}
+.row{padding:15px 0}
+.about-grid{align-items:center}
+.about-copy p{margin-top:14px}
+.stats{margin-top:26px}
+.stat{padding-top:18px}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+.principle{display:block;padding:18px 0 0}
+.principle .ic{margin:0 0 10px}
+.principle h3{font-size:19px}
+.principle p{font-size:13.5px}
+.step{padding:19px 0}
+.visit{margin-top:22px}
+.gallery img{aspect-ratio:16/9.5}
+.faq button{padding:19px 0}
+@media (max-width:1020px){
+  .hero{justify-content:center}
+  .hero-side{grid-template-columns:1fr 1fr}
+  .hero-media img{height:100%;min-height:300px}
+  .principles{grid-template-columns:1fr;gap:0}
+  .principle{display:flex;gap:16px;padding:15px 0}
+}
+@media (max-width:760px){
+  .hero{justify-content:flex-start;padding-top:calc(var(--header-h) + 12px)}
+  .hero h1{font-size:clamp(42px,12.5vw,56px)}
+  .hero-side{grid-template-columns:1fr}
+  .hero-media img{height:215px;min-height:0}
+  section{padding:48px 0;min-height:0}
+}
+@media (max-height:760px) and (min-width:761px){
+  .hero-media img{height:220px}
+  .hero-index a{padding:7px 0}
+  .hero h1{font-size:clamp(46px,5.6vw,76px)}
+  .hero-foot{display:none}
+}
 </style>
 </head>
 <body>
