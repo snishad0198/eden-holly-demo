@@ -499,6 +499,25 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
 #treatments .row .dur{font-size:11.5px}
 #treatments .menu-note{margin-top:14px;padding-top:13px}
 @media (max-width:760px){#treatments .row{padding:11px 0}}
+/* treatments redesign: compact card, fits one screen */
+#treatments{padding:clamp(28px,4vh,44px) 0}
+#treatments .sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:14px}
+#treatments h2{font-size:clamp(30px,3.2vw,44px)}
+#treatments .sec-head .lede{display:none}
+#treatments .tabs{margin-bottom:6px}
+#treatments .panel.active{display:grid;grid-template-columns:repeat(3,1fr);column-gap:40px}
+#treatments .row{padding:11px 0;align-items:center}
+#treatments .row .note{display:none}
+#treatments .row .dur{display:none}
+#treatments .row .name{font-size:16.5px;line-height:1.3}
+#treatments .row .price{font-size:15.5px;white-space:nowrap}
+#treatments .menu-note{margin-top:16px;padding-top:14px}
+@media (max-width:1020px){#treatments .panel.active{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  #treatments .panel.active{grid-template-columns:1fr}
+  #treatments .row{padding:12px 0}
+  #treatments .sec-head{display:block}
+}
 </style>
 </head>
 <body>
