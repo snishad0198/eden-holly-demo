@@ -11,11 +11,12 @@ A premium demo homepage concept for **Eden Holly Clinic**, an aesthetics clinic 
 - About Eden: the rebrand from FillerdWithLove, honest-advice approach and clinic principles
 - Booking in three steps and consultation details
 - FAQ answered from the clinic's own booking notes
-- Book buttons go to the clinic's real online booking page
+- Booking page (`booking.html`): treatment, day and time picker with the clinic's real prices and a demo confirmation
+- Gift card page (`gift-cards.html`): amount picker, live card preview and demo checkout
 
 ## Design and tech
 
-- Single-file HTML, CSS and JavaScript, no build step
+- Static HTML, CSS and JavaScript pages, no build step
 - Editorial porcelain, ink and rouge palette with Fraunces serif and Manrope
 - Mobile-first responsive layout, menu with treatment sub-menus, tabbed price menu
 - Scroll-linked motion and reveal animations with reduced-motion support
