@@ -456,6 +456,14 @@ h2{font-size:clamp(34px,4vw,52px)}
 .mobile-menu{padding-top:calc(var(--header-h) + 18px)}
 .mobile-menu a.big{font-size:30px;padding:14px 0}
 .mobile-menu .sub a{padding:8px 0 8px 16px}
+
+/* treatments inside submenu */
+.mobile-menu .menu-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;font-family:var(--serif);font-size:30px;padding:14px 0;border-bottom:1px solid var(--line-soft);text-align:left}
+.mobile-menu .menu-toggle .chev{width:20px;height:20px;transition:transform .35s var(--ease)}
+.mobile-menu .menu-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.mobile-menu .sub-wrap{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.mobile-menu .sub-wrap.open{max-height:280px}
+.mobile-menu .sub-wrap .sub{border-bottom:1px solid var(--line-soft)}
 </style></head><body><header id="header" class="scrolled"><div class="header-in">
 <a class="wordmark" href="index.html">EDEN HOLLY<small>CLINIC</small></a>
 <nav class="main" aria-label="Main">
@@ -465,7 +473,7 @@ h2{font-size:clamp(34px,4vw,52px)}
 <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg class="ic ic-open" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ic ic-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div></header>
 <div class="mobile-menu" id="mobileMenu">
-<a class="big" href="index.html#treatments">Treatments</a>
+<button class="menu-toggle" aria-expanded="false">Treatments <svg class="ic chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><div class="sub-wrap"><div class="sub"><a href="index.html#treatments">Dermal filler <span>from £130</span></a><a href="index.html#treatments">Anti-wrinkle <span>from £130</span></a><a href="index.html#treatments">Skin &amp; regenerative <span>from £90</span></a><a href="index.html#treatments">Packages &amp; dissolving <span>from £150</span></a></div></div>
 <a class="big" href="index.html#about">About Eden</a>
 <a class="big" href="gift-cards.html">Gift cards</a>
 <a class="big" href="index.html#faq">FAQ</a>
@@ -561,4 +569,7 @@ document.getElementById('buy').onclick=function(){
  window.scrollTo({top:0,behavior:'smooth'});
 };
 })();
-</script></body></html>
+</script><script>
+(function(){var t=document.querySelector('.menu-toggle');if(!t)return;var w=t.nextElementSibling;t.addEventListener('click',function(){var open=w.classList.toggle('open');t.setAttribute('aria-expanded',open?'true':'false');});})();
+</script>
+</body></html>
